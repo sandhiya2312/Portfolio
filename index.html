@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <title>Sandhiya</title>
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <link rel="stylesheet" href="Styles.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+</head> 
+
+<body>
+   
+    <nav>
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="1000">
+               
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"><a href="#">Home</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="200"><a href=" education.html">Education</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="skills.html">Skills</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="300"><a href="project.html">Projects</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="400"><a href="certificates.html">Certificates</a></div>
+                
+                 
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+
+       
+    </nav>
+
+   
+    <section>
+        <div class="main-container">
+            <div class="image">
+                <img src="sandhiya.jpeg" style="position: absolute; height: 60%; width: 30%; top: 30%; left:190px;  border-radius: 40%;">
+            </div>
+            
+            <div class="content">
+                <h1 data-aos="fade-left" data-aos-duration="1000" data-aos-delay="800">Hey I'm <span>SANDHIYA S</span></h1>
+                <div class="typewriter" data-aos="fade-right" data-aos-duration="1000" data-aos-delay="900">I'm a <span></span></div>
+                
+                <p data-aos="flip-up" data-aos-duration="1000" data-aos-delay="1000" style="text-align:justify;">
+                    Enthusiastic and motivated Information Technology graduate (2026) with a 
+                    strong foundation in programming, technical concepts, and problem-solving. 
+                    Familiar with Java, C, web technologies, and database management, with 
+                    hands-on experience in developing academic projects. A quick learner with 
+                    strong communication, leadership, and time management skills, passionate 
+                    about continuous learning and adapting to new technologies. Eager to 
+                    contribute knowledge, take on new challenges, and grow professionally in 
+                    a dynamic work environment. 
+                </p>
+
+                <div class="social-links" data-aos="flip-down" data-aos-duration="1000" data-aos-delay="1200">
+                    <a href="https://github.com/sandhiya2312"><i class="fa-brands fa-github"></i></a>
+                    <a href="http://geeksforgeeks.org/user/sandhiyasenthilkumar/"><i class="fas fa-external-link-alt"></i></a>
+                    <a href="https://www.linkedin.com/in/sandhiya-s-4b509626a"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://leetcode.com/u/sankarthick127/"><i class="fa-brands fa-leanpub"></i></a> 
+                </div>
+
+                <div class="btn" data-aos="zoom-out-left" data-aos-duration="1000" data-aos-delay="1300">
+                   <button><a href="resume.html">View CV</a>  </button>                      
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+    <script>
+        AOS.init({ offset: 0 });
+    </script>
+
+   
+    <script>
+        function hamburg() {
+            const navbar = document.querySelector(".dropdown");
+            navbar.style.transform = "translateY(0px)";
+        }
+
+        function cancel() {
+            const navbar = document.querySelector(".dropdown");
+            navbar.style.transform = "translateY(-500px)";
+        }
+    </script>
+</body>
+</html>
